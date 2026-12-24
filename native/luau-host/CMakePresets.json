@@ -214,6 +214,9 @@
       "configuration": "Release",
       "output": {
         "outputOnFailure": true
+      },
+      "execution": {
+        "jobs": 2
       }
     },
     {
@@ -221,6 +224,9 @@
       "configurePreset": "linux-sanitize",
       "output": {
         "outputOnFailure": true
+      },
+      "execution": {
+        "jobs": 2
       }
     },
     {
@@ -228,6 +234,9 @@
       "configurePreset": "linux-x64",
       "output": {
         "outputOnFailure": true
+      },
+      "execution": {
+        "jobs": 2
       }
     },
     {
@@ -235,6 +244,9 @@
       "configurePreset": "linux-x64-shipping",
       "output": {
         "outputOnFailure": true
+      },
+      "execution": {
+        "jobs": 2
       }
     }
   ]
